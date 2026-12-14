@@ -1,0 +1,39 @@
+Create a customer registration application.
+
+Fields:
+- Name
+- Email
+- Phone number
+- Date of Birth
+
+Requirements:
+- All fields are mandatory.
+- Email must be valid.
+- Future date of birth must be rejected.
+
+Generate clean Python code and explain it.
+
+===========================================================
+
+Project Name - Online Book Store
+
+Build a clean, modular, and user-friendly application for an online book store.
+
+- Customer Registration Fields:
+
+- Full Name (Text)
+- Email Address (Text)
+- Phone Number (Text / Numeric string)
+- Date of Birth (DOB) (Date in YYYY-MM-DD format)
+- Delivery Address (Country, City, Pincode, Street Address — optional at signup or required before checkout).
+
+- Core Validation & Business Rules:
+Mandatory Fields: All required customer and order fields must be non-empty
+Email Validation: Must follow a valid email format
+Phone Number Validation: Must accept a valid 10-digit mobile number
+Date of Birth & Age Rules:  Must be a valid calendar date (YYYY-MM-DD)
+
+- Key Store Features
+Book Catalog & Search: Browse books with Title, Author
+Cart & Checkout Flow: Add/remove books, update quantities, calculate subtotal/taxes/delivery charges, and generate an order summary.
+Data Persistence: Store registered customers
