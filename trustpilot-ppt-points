@@ -1,42 +1,40 @@
 TrustPilot – Presentation Speech
 
 Slide 1 – Introduction (10 seconds)
-Good afternoon, everyone!
-I'm Shailendra, representing Team IngenAI.
 
-Today, I'm excited to introduce TrustPilot – an AI-powered engineering assistant that transforms development requirements into code, tests it, and attempts to fix issues before the code moves forward.
+Good afternoon, everyone!
+My name is Shailendra and I am representing Team IngenAI.
+
+Today, I'm excited to introduce our product TrustPilot – an AI-powered engineering assistant that transforms development requirements into code, tests it, and attempts to fix issues before the code moves forward.
 
 Slide 2 – Product Introduction (10 seconds)
 let me quickly show how TrustPilot looks like.
 This is our application, where developers can provide their requirements, generate code, execute tests, and review the results – all in one place.
 
 Slide 3 – Meet the Team (5 seconds)
-And this is the team behind TrustPilot, who worked together to turn this idea into reality.
+And this is the team behind TrustPilot, who worked together to turn this idea into action.
 
 Slide 4 – The Challenge & Our Solution (20 seconds)
 So, why did we build TrustPilot?
 
 We observed that AI coding tools can generate code very quickly, but there is still a trust gap.
 Does the code actually work? Does it meet the requirements? Are there any logic or syntax issues?
-Developers still need to spend significant time testing, debugging, and understanding the code.
+Developers still need to spend significant time testing, debugging, and understanding the code. 
 
 That's exactly the gap TrustPilot is addressing here.
 
-It doesn't just generate code; it also generates tests, executes them, and attempts to repair failures.
+It doesn't just generate code; it also generates tests cases, executes them, and attempts to repair failures.
 
 Slide 5 – How TrustPilot Works (30 seconds)
 Now, let me quickly explain how it works. We have multiple specialised AI agents working together.
 
 First, the developer provides a requirement. The Code Generation Agent generates the application code and project files. 
-Next, the Test Agent creates test cases and executes them.
+Next, the Test Agent creates test cases and executes them and gives the output of it.
 If any tests fail, the Repair Agent analyses the failure and attempts to fix the source code and perform re-test here.
 Once the results are ready, the developer can review the changes and approve them before publishing.
-
 So, it's a continuous generate, verify, and repair cycle, with human approval in control.
 Slide 6 – Key Capabilities (15 seconds)
-Apart from code generation and self-healing, TrustPilot offers several other capabilities.
-These include automated test generation and execution, code analysis, Repository Intelligence to understand existing repositories, and GitHub workflow integration.
-
+Apart from code generation, test generation and self-healing, TrustPilot offers other capabilities like code analysis, Repository Intelligence to understand existing repositories and create test cases for it, and GitHub workflow integration.
 Our goal is to support developers throughout the engineering lifecycle, not just during code generation.
 
 Slide 7 – Demo Transition (5 seconds)
